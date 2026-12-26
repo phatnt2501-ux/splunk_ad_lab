@@ -1,0 +1,2 @@
+index=windows source="XmlWinEventLog:Security" EventCode=4720
+| table _time host SubjectUserName TargetUserName TargetDomainName

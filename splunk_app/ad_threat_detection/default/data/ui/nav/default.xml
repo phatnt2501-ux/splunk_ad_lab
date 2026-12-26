@@ -1,0 +1,5 @@
+<nav>
+  <view name="ad_security_overview" default="true"/>
+  <view name="search"/>
+  <collection label="Alerts"><a href="alerts">All alerts</a></collection>
+</nav>

@@ -1,0 +1,14 @@
+*.evtx
+*.pcap
+*.ova
+*.vmdk
+*.vdi
+*.iso
+*.exe
+*.msi
+*.log
+*.pem
+*.key
+passwd
+local/
+.DS_Store

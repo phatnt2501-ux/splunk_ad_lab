@@ -1,0 +1,4 @@
+index=windows source="XmlWinEventLog:Security" (EventCode=4728 OR EventCode=4732 OR EventCode=4756)
+| where match(TargetSid,"-512$|-518$|-519$|S-1-5-32-544$")
+| table _time host SubjectUserName TargetUserName MemberName MemberSid
+| rename SubjectUserName AS changed_by, TargetUserName AS group_name

@@ -1,0 +1,6 @@
+index=windows source="XmlWinEventLog:Security" (EventCode=4625 OR (EventCode=4771 Status="0x18"))
+| eval src=replace(IpAddress,"^::ffff:",""), user=lower(TargetUserName)
+| where NOT like(user,"%$")
+| bin _time span=5m
+| stats count AS failures values(src) AS sources BY _time user
+| where failures>=10

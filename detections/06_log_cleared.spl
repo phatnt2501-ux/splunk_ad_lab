@@ -1,0 +1,3 @@
+index=windows source="XmlWinEventLog:Security" EventCode=1102
+| rex "<SubjectUserName>(?<cleared_by>[^<]+)</SubjectUserName>"
+| table _time host cleared_by
